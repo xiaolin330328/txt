@@ -1,3 +1,11 @@
+凤凰中文,http://120.237.39.10:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&down=1
+凤凰资讯,http://120.237.39.10:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1
+凤凰香港,http://36.136.11.222:18885/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+凤凰中文,http://[2409:8087:2001:20:2800:0:df6e:eb22]:80/ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
+凤凰资讯,http://[2409:8087:2001:20:2800:0:df6e:eb19]:80/ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8
+凤凰香港,http://[2409:8087:2001:20:2800:0:df6e:eb23]:80/ott.mobaibox.com/PLTV/1/224/3221228530/1.m3u8
+
+
 CCTV1,http://121.19.134.85:808/hls/1/index.m3u8
 CCTV2,http://121.19.134.85:808/hls/2/index.m3u8
 CCTV3,http://121.19.134.85:808/hls/3/index.m3u8
@@ -229,39 +237,6 @@ CCTV-17HD,http://206.187.210.30/sf/yt.php?l=0&type=play&id=nxws
 CCTV-17HD,http://206.187.210.30/sf/yt.php?l=1&type=play&id=btws
 CCTV-5+HD,http://206.187.210.30/sf/yt.php?l=0&type=play&id=ybws
 CCTV-5+HD,http://206.187.210.30/sf/yt.php?l=1&type=play&id=nlws
-
-
-【福建】福建广电
-永春综合,http://124.77.81.21:1905/relay/gdy-1792-2311.m3u8
-福清综合,http://124.77.81.21:1905/relay/gdy-699-1945.m3u8
-闽侯综合,http://124.77.81.21:1905/relay/gdy-2068-2656.m3u8
-尤溪综合,http://124.77.81.21:1905/relay/gdy-765-2055.m3u8
-霞浦综合,http://124.77.81.21:1905/relay/gdy-2803-3350.m3u8
-莆田文旅生活,http://124.77.81.21:1905/relay/putian-culture.m3u8
-【湖南】长沙电信
-衡阳新闻综合高清,http://tools.hnwsx.cn:802/udp/239.76.255.13:9000
-邵阳新闻综合高清,http://tools.hnwsx.cn:802/udp/239.76.255.21:9000
-邵阳文旅民生高清,http://tools.hnwsx.cn:802/udp/239.76.248.22:1234
-长沙文旅高清,http://tools.hnwsx.cn:802/udp/239.76.255.42:9000
-涟源综合高清,http://tools.hnwsx.cn:802/udp/239.76.255.48:9000
-汨罗综合高清,http://tools.hnwsx.cn:802/udp/239.76.255.47:9000
-双峰综合高清,http://tools.hnwsx.cn:802/udp/239.76.255.46:9000
-湘潭新闻综合,http://tools.hnwsx.cn:802/udp/239.76.255.4:9000
-新田综合,http://tools.hnwsx.cn:802/udp/239.76.255.44:9000
-麻阳综合,http://tools.hnwsx.cn:802/udp/239.76.255.45:9000
-娄底综合高清,http://tools.hnwsx.cn:802/udp/239.76.255.18:9000
-冷水江综合,http://tools.hnwsx.cn:802/udp/239.76.255.40:9000
-蓝山综合,http://tools.hnwsx.cn:802/udp/239.76.255.38:9000
-津市综合高清,http://tools.hnwsx.cn:802/udp/239.76.255.30:9000
-桂东综合,http://tools.hnwsx.cn:802/udp/239.76.253.231:9000
-洞口综合高清,http://tools.hnwsx.cn:802/udp/239.76.255.34:9000
-道县综合,http://tools.hnwsx.cn:802/udp/239.76.255.28:9000
-郴州综合高清,http://tools.hnwsx.cn:802/udp/239.76.253.75:9000
-茶陵新闻综合,http://tools.hnwsx.cn:802/udp/239.76.255.27:9000
-宁乡综合高清,http://tools.hnwsx.cn:802/udp/239.76.255.57:9000
-怀化新闻综合,http://tools.hnwsx.cn:802/udp/239.76.255.12:9000
-
-有效期：209天
 【安徽】亳州电信
 合肥新闻高清,http://iptv.ahhmzn.top:2025/udp/238.1.78.111:6760
 广德新闻综合高清,http://iptv.ahhmzn.top:2025/udp/238.1.78.212:7568
@@ -314,19 +289,8 @@ CCTV-5+HD,http://206.187.210.30/sf/yt.php?l=1&type=play&id=nlws
 芜湖生活,http://iptv.ahhmzn.top:2025/udp/238.1.78.80:6512
 利辛新闻综合,http://iptv.ahhmzn.top:2025/udp/238.1.78.196:7440
 泾县新闻综合,http://iptv.ahhmzn.top:2025/udp/238.1.78.217:7608
-
 有效期：223天
-【福建】厦门电信
-福州新闻综合高清,http://woc.iiiya.cn:18888/udp/239.61.5.97:1025
-平潭综合高清,http://woc.iiiya.cn:18888/udp/239.61.5.117:1025
-福建综合高清,http://woc.iiiya.cn:18888/udp/239.61.4.1:1025
-福建新闻高清,http://woc.iiiya.cn:18888/udp/239.61.4.4:1025
-福建文旅体育高清,http://woc.iiiya.cn:18888/udp/239.61.4.6:1025
-福建少儿高清,http://woc.iiiya.cn:18888/udp/239.61.4.9:1025
-海峡卫视高清,http://woc.iiiya.cn:18888/udp/239.61.2.151:8894
-福建教育高清,http://woc.iiiya.cn:18888/udp/239.61.2.173:9026
 
-有效期：193天
 【-】泛播代理
 TVB plus高清,https://cdn3.indevs.in/stream/tvb/tvbp/
 TVB 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
@@ -403,126 +367,6 @@ TVB Plus(WebVTT字幕),https://10.fast.hidns.vip/163189/tvbp/
 龙华戏剧,https://8.fast.hidns.vip/163189/lhxj
 公视戏剧,https://cdn12.178.indevs.in/163189/gsxj
 靖天戏剧台,https://cdn12.178.indevs.in/163189/jtxj
-
-🔎 靖天
-
-找到 28 个结果
-
-第 1/3 页
-
-靖天映画,https://cdn12.178.indevs.in/163189/jtyh
-靖天戏剧台,https://cdn12.178.indevs.in/163189/jtxj
-靖天电影台,https://cdn12.178.indevs.in/163189/jtdy
-靖天電影,http://iptv.4666888.xyz/iptv2A.php?id=56
-靖天綜合台,http://4gtv.cnlive.club/channel/3f6ecb92/index.m3u8?q=1782639885837
-靖天日本台,http://4gtv.cnlive.club/channel/3f1816f7/index.m3u8?q=1782639885837
-靖天卡通台,http://4gtv.cnlive.club/channel/3ed78a45/index.m3u8?q=1782639885837
-靖天育樂台,http://4gtv.cnlive.club/channel/3f7d0a6e/index.m3u8?q=1782639885837
-KLT-靖天國際台,http://4gtv.cnlive.club/channel/n481b36ac/index.m3u8?q=1782639885837
-Nice TV 靖天歡樂台,http://4gtv.cnlive.club/channel/n122ce57e/index.m3u8?q=1782639885837
-
-🔎 东森
-
-找到 9 个结果
-
-第 1/1 页
-
-东森电影,https://smt.1678520.xyz/163189/dsdy
-东森戏剧,https://smt.1678520.xyz/163189/dsxj
-东森洋片,https://smt.1678520.xyz/163189/dsyp
-东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
-东森超视,rtmp://f13h.mine.nu/sat/tv331
-东森电影,http://111.59.139.82:11888/tsfile/live/1205_1.m3u8?key=txiptv&playlive=1&authid=0
-东森电影,https://smt.1678520.xyz/163189/dsdy
-东森戏剧,https://smt.1678520.xyz/163189/dsxj
-东森洋片,https://smt.1678520.xyz/163189/dsyp
-
-🔎 纬来
-
-找到 9 个结果
-
-第 1/1 页
-
-纬来电影台,https://smt.1678520.xyz/163189/wldy
-纬来戏剧台,https://smt.1678520.xyz/163189/wlxj
-纬来体育台,https://smt.1678520.xyz/163189/wlty
-纬来育乐,rtmp://f13h.mine.nu/sat/tv701
-纬来日本,rtmp://f13h.mine.nu/sat/tv771
-纬来体育,rtmp://f13h.mine.nu/sat/tv721
-纬来电影台,https://smt.1678520.xyz/163189/wldy
-纬来戏剧台,https://smt.1678520.xyz/163189/wlxj
-
-黄金华剧台(WebVTT字幕),https://10.fast.hidns.vip/163189/hjhjt/
-龙华电影,https://8.fast.hidns.vip/163189/lhdy
-龙华电影,https://8.fast.hidns.vip/163189/lhdy
-北京IPTV淘电影,http://115.171.216.32:4000/rtp/225.1.8.38:8002
-北京IPTV淘电影,http://115.171.216.40:4000/rtp/225.1.8.38:8002
-北京IPTV淘电影,http://111.196.134.175:20000/rtp/239.3.1.250:8001
-北京IPTV淘电影,http://114.254.35.6:8888/rtp/239.3.1.250:8001
-北京IPTV淘电影,http://114.254.39.86:8888/rtp/239.3.1.250:8001
-北京IPTV淘电影,http://114.254.85.191:4022/rtp/239.3.1.250:8001
-北京IPTV淘电影,http://123.118.58.227:8686/rtp/239.3.1.250:8001
-
-🔎 4K超清
-
-找到 9 个结果
-
-第 1/1 页
-
-笑傲江湖 4K超清,https://live.ottiptv.cc/yy/1354282410
-北京IPTV4K超清,http://115.171.216.32:4000/rtp/225.1.8.211:8002
-北京IPTV4K超清,http://115.171.216.40:4000/rtp/225.1.8.211:8002
-北京IPTV4K超清,http://111.196.134.175:20000/rtp/239.3.1.249:8001
-北京IPTV4K超清,http://114.254.35.6:8888/rtp/239.3.1.249:8001
-北京IPTV4K超清,http://114.254.39.86:8888/rtp/239.3.1.249:8001
-北京IPTV4K超清,http://114.254.85.191:4022/rtp/239.3.1.249:8001
-北京IPTV4K超清,http://123.118.58.227:8686/rtp/239.3.1.249:8001
-北京IPTV4K超清,http://221.220.133.38:8012/rtp/239.3.1.249:8001
-中天新闻,http://iactive-clink.com:8081/live/888ztxw.m3u8
-中天新闻,http://111.0.115.129:8081/live/666ztxw.m3u8
-中天新闻,http://safe.shanghairta.com:8081/live/000ztxw.m3u8
-中天新闻,http://hsjky.com.cn:8081/live/999ztxw.m3u8
-湖南电视剧,http://118.248.156.97:8889/udp/239.76.253.108:9000
-湖南电视剧FHD,http://118.248.156.97:8889/udp/239.76.252.118:9000
-湖南电视剧,http://118.248.156.97:8889/udp/239.76.246.108:1234
-湖南电视剧FHD,http://118.248.156.97:8889/udp/239.76.245.118:1234
-湖南电视剧,http://118.251.19.80:8188/udp/239.76.253.108:9000
-湖南电视剧FHD,http://118.251.19.80:8188/udp/239.76.252.118:9000
-湖南电视剧,http://118.251.19.80:8188/udp/239.76.246.108:1234
-湖南电视剧FHD,http://118.251.19.80:8188/udp/239.76.245.118:1234
-湖南电视剧,http://58.46.29.235:8188/udp/239.76.253.108:9000
-湖南电视剧FHD,http://58.46.29.235:8188/udp/239.76.252.118:9000
-
-
-
-🔎 凤凰资讯
-
-找到 20 个结果
-
-第 1/2 页
-
-凤凰资讯,http://27.39.122.2:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
-凤凰资讯,http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
-凤凰资讯,http://61.178.227.57:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-凤凰资讯,https://cdn6.cc.cd/163189/fhzx
-凤凰资讯频标,http://m.061899.xyz/mg/fhzx
-凤凰资讯,http://k.061899.xyz/k.php?id=fhzx
-凤凰资讯,http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
-凤凰资讯,http://111.59.139.82:11888/tsfile/live/1214_1.m3u8?key=txiptv&playlive=1&authid=0
-凤凰资讯,https://cdn6.cc.cd/163189/fhzx
-凤凰资讯,http://live2.rxip.sc96655.com/live/test2_4000.m3u8?E=1&U=1&A=1&K=1&P=1&S=1
-
-NOW新闻台,https://fast.hidns.vip/163189/now
-NOW星影台,http://173.208.234.146/live/nowxy.m3u8?zbj
-NOW爆谷台,http://173.208.234.146/live/nowbg.mzbj?zbj
-NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
-
-🔎 Tvb
-
-找到 62 个结果
-
-第 1/7 页
-
 TVB plus备,https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 TVB Plus(字幕),https://cdn3.indevs.in/stream/tvb/tvbp/
 TVB1,https://cdn6.cc.cd/163189/tvb1
